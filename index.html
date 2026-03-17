@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- ============================================================
+       BeGlamz Salon & Reflexology — Landing Page
+       Stack: Plain HTML / CSS / JS | Mobile-first
+       ============================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO Meta (FR-08) ── -->
+  <title>BeGlamz Salon & Reflexology | Cantik & Rileks di Jantung Jakarta</title>
+  <meta name="description" content="BeGlamz Salon & Reflexology hadir di Mall Ambassador, Jakarta Selatan. Layanan hair care, reflexology, nail care, dan facial treatment profesional dengan suasana premium dan nyaman." />
+  <meta name="keywords" content="salon jakarta, reflexology kuningan, hair care, nail care, facial jakarta, mall ambassador salon" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://beglamzsalon.github.io/" />
+
+  <!-- ── Open Graph (FR-08) ── -->
+  <meta property="og:type" content="business.business" />
+  <meta property="og:title" content="BeGlamz Salon & Reflexology" />
+  <meta property="og:description" content="Cantik & Rileks di Jantung Jakarta. Temukan layanan salon premium kami di Mall Ambassador, Jakarta Selatan." />
+  <meta property="og:url" content="https://beglamzsalon.github.io/" />
+  <meta property="og:image" content="https://beglamzsalon.github.io/assets/og-image.jpg" />
+  <meta property="og:locale" content="id_ID" />
+  <meta property="og:site_name" content="BeGlamz Salon & Reflexology" />
+
+  <!-- ── Twitter Card ── -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="BeGlamz Salon & Reflexology" />
+  <meta name="twitter:description" content="Cantik & Rileks di Jantung Jakarta. Salon premium di Mall Ambassador, Jakarta Selatan." />
+
+  <!-- ── Google Fonts ── -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- ── Stylesheet ── -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- ── LocalBusiness JSON-LD Structured Data (FR-08) ── -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "BeGlamz Salon & Reflexology",
+    "description": "Salon kecantikan dan reflexology profesional di Mall Ambassador, Jakarta Selatan.",
+    "url": "https://beglamzsalon.github.io/",
+    "telephone": "+6281234567890",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Mall Ambassador Lt. 2, Jl. Prof. Dr. Satrio Kav. 3-5",
+      "addressLocality": "Kuningan",
+      "addressRegion": "Jakarta Selatan",
+      "addressCountry": "ID"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+        "opens": "10:00",
+        "closes": "21:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "11:00",
+        "closes": "20:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/beglamzsalon"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- ============================================================
+       STICKY NAVIGATION BAR (FR-10)
+       ============================================================ -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="BeGlamz — kembali ke atas">
+        <span class="nav-logo-text">BeGlamz</span>
+      </a>
+
+      <!-- Hamburger toggle for mobile -->
+      <button class="nav-toggle" id="nav-toggle" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-menu">
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-menu" id="nav-menu" role="list">
+        <li><a href="#about"        class="nav-link">About</a></li>
+        <li><a href="#services"     class="nav-link">Services</a></li>
+        <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+        <li><a href="#location"     class="nav-link">Location</a></li>
+        <li><a href="#contact"      class="nav-link nav-link--cta">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+
+  <!-- ============================================================
+       HERO SECTION (FR-01)
+       ============================================================ -->
+  <section class="hero" id="hero" aria-labelledby="hero-heading">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+
+      <!-- Logo placeholder -->
+      <div class="hero__logo" aria-label="BeGlamz logo placeholder">
+        <span class="hero__logo-icon">✦</span>
+        <span class="hero__logo-name">BeGlamz</span>
+      </div>
+
+      <p class="hero__sub">Salon &amp; Reflexology</p>
+      <h1 class="hero__tagline" id="hero-heading">Cantik &amp; Rileks<br/>di Jantung Jakarta</h1>
+      <p class="hero__desc">Layanan kecantikan &amp; relaksasi premium di Mall Ambassador, Jakarta Selatan.</p>
+
+      <!-- Primary WhatsApp CTA (FR-06) -->
+      <a
+        href="https://wa.me/6281234567890?text=Halo%20BeGlamz%21%20Saya%20ingin%20membuat%20janji%20untuk%20%5Blayanan%5D.%20Apakah%20ada%20slot%20yang%20tersedia%3F"
+        class="btn btn--primary btn--hero"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Buat janji via WhatsApp"
+      >
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Buat Janji via WhatsApp
+      </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="hero__scroll" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       ABOUT SECTION (FR-02)
+       ============================================================ -->
+  <section class="section about" id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__label">Tentang Kami</span>
+        <h2 class="section__title" id="about-heading">Keindahan &amp; Ketenangan dalam Satu Tempat</h2>
+      </div>
+
+      <div class="about__grid">
+        <div class="about__text">
+          <p class="about__lead">
+            BeGlamz Salon &amp; Reflexology hadir sebagai ruang kecantikan dan relaksasi premium
+            yang memadukan layanan salon modern dengan terapi reflexology tradisional.
+          </p>
+          <p>
+            Berlokasi strategis di Mall Ambassador, Kuningan — jantung bisnis Jakarta Selatan —
+            kami melayani para profesional dan pecinta kecantikan yang menginginkan pengalaman
+            <em>self-care</em> berkualitas tanpa harus jauh dari pusat kota.
+          </p>
+          <p>
+            Tim kami terdiri dari stylist dan terapis berpengalaman yang berkomitmen memberikan
+            layanan terbaik dalam suasana yang hangat, bersih, dan nyaman. Karena kamu layak
+            mendapatkan yang terbaik.
+          </p>
+          <a href="#services" class="btn btn--outline">Lihat Layanan Kami</a>
+        </div>
+
+        <div class="about__stats" aria-label="Statistik BeGlamz">
+          <div class="stat-card">
+            <span class="stat-card__number">5+</span>
+            <span class="stat-card__label">Tahun Pengalaman</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">1K+</span>
+            <span class="stat-card__label">Pelanggan Puas</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">4</span>
+            <span class="stat-card__label">Kategori Layanan</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__number">★ 4.9</span>
+            <span class="stat-card__label">Rating Pelanggan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       SERVICES SECTION (FR-03)
+       ============================================================ -->
+  <section class="section services" id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__label">Layanan Kami</span>
+        <h2 class="section__title" id="services-heading">Temukan Layanan yang Tepat Untukmu</h2>
+        <p class="section__desc">Dari ujung rambut hingga ujung kaki — kami siap membuatmu tampil cantik dan merasa rileks.</p>
+      </div>
+
+      <div class="services__grid">
+
+        <!-- Hair Care -->
+        <article class="service-card" aria-labelledby="service-hair">
+          <div class="service-card__icon" aria-hidden="true">💇‍♀️</div>
+          <h3 class="service-card__title" id="service-hair">Hair Care</h3>
+          <p class="service-card__desc">Potong, blow-dry, rebonding, coloring, dan perawatan rambut lainnya oleh stylist profesional berpengalaman.</p>
+          <ul class="service-card__list" aria-label="Layanan hair care">
+            <li>Potong &amp; Blow-dry</li>
+            <li>Hair Coloring</li>
+            <li>Rebonding &amp; Smoothing</li>
+            <li>Hair Treatment &amp; Mask</li>
+          </ul>
+          <a href="https://wa.me/6281234567890?text=Halo%20BeGlamz%21%20Saya%20ingin%20membuat%20janji%20untuk%20Hair%20Care.%20Apakah%20ada%20slot%20yang%20tersedia%3F"
+             class="service-card__btn" target="_blank" rel="noopener noreferrer">
+            Buat Janji
+          </a>
+        </article>
+
+        <!-- Reflexology -->
+        <article class="service-card service-card--featured" aria-labelledby="service-reflex">
+          <div class="service-card__badge">Popular</div>
+          <div class="service-card__icon" aria-hidden="true">🦶</div>
+          <h3 class="service-card__title" id="service-reflex">Reflexology</h3>
+          <p class="service-card__desc">Terapi pijat refleksi tradisional untuk melancarkan sirkulasi, meredakan stress, dan mengembalikan energi tubuh.</p>
+          <ul class="service-card__list" aria-label="Layanan reflexology">
+            <li>Foot Reflexology</li>
+            <li>Full Body Massage</li>
+            <li>Back &amp; Shoulder Therapy</li>
+            <li>Aromatherapy Treatment</li>
+          </ul>
+          <a href="https://wa.me/6281234567890?text=Halo%20BeGlamz%21%20Saya%20ingin%20membuat%20janji%20untuk%20Reflexology.%20Apakah%20ada%20slot%20yang%20tersedia%3F"
+             class="service-card__btn" target="_blank" rel="noopener noreferrer">
+            Buat Janji
+          </a>
+        </article>
+
+        <!-- Nail Care -->
+        <article class="service-card" aria-labelledby="service-nail">
+          <div class="service-card__icon" aria-hidden="true">💅</div>
+          <h3 class="service-card__title" id="service-nail">Nail Care</h3>
+          <p class="service-card__desc">Manicure, pedicure, nail art, dan gel extension untuk tampilan kuku yang sempurna dan terawat.</p>
+          <ul class="service-card__list" aria-label="Layanan nail care">
+            <li>Manicure &amp; Pedicure</li>
+            <li>Gel Polish &amp; Nail Art</li>
+            <li>Nail Extension</li>
+            <li>Nail Repair &amp; Treatment</li>
+          </ul>
+          <a href="https://wa.me/6281234567890?text=Halo%20BeGlamz%21%20Saya%20ingin%20membuat%20janji%20untuk%20Nail%20Care.%20Apakah%20ada%20slot%20yang%20tersedia%3F"
+             class="service-card__btn" target="_blank" rel="noopener noreferrer">
+            Buat Janji
+          </a>
+        </article>
+
+        <!-- Facial & Beauty -->
+        <article class="service-card" aria-labelledby="service-facial">
+          <div class="service-card__icon" aria-hidden="true">✨</div>
+          <h3 class="service-card__title" id="service-facial">Facial &amp; Beauty</h3>
+          <p class="service-card__desc">Perawatan wajah intensif untuk kulit bersih, cerah, dan sehat. Menggunakan produk pilihan berkualitas premium.</p>
+          <ul class="service-card__list" aria-label="Layanan facial dan kecantikan">
+            <li>Deep Cleansing Facial</li>
+            <li>Brightening Treatment</li>
+            <li>Acne Treatment</li>
+            <li>Eye &amp; Lip Treatment</li>
+          </ul>
+          <a href="https://wa.me/6281234567890?text=Halo%20BeGlamz%21%20Saya%20ingin%20membuat%20janji%20untuk%20Facial%20%26%20Beauty.%20Apakah%20ada%20slot%20yang%20tersedia%3F"
+             class="service-card__btn" target="_blank" rel="noopener noreferrer">
+            Buat Janji
+          </a>
+        </article>
+
+      </div><!-- /.services__grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       TESTIMONIALS SECTION (FR-04)
+       ============================================================ -->
+  <section class="section testimonials" id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__label">Apa Kata Mereka</span>
+        <h2 class="section__title" id="testimonials-heading">Pelanggan Kami Berbicara</h2>
+      </div>
+
+      <div class="testimonials__grid">
+
+        <!-- Testimonial 1 -->
+        <blockquote class="testimonial-card" cite="#testimonials">
+          <div class="testimonial-card__stars" aria-label="Rating 5 bintang">★★★★★</div>
+          <p class="testimonial-card__quote">
+            "Reflexology-nya luar biasa! Setelah seharian kerja di depan laptop, satu sesi foot
+            reflexology di BeGlamz bikin badan fresh lagi. Terapisnya ramah dan profesional banget."
+          </p>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar" aria-hidden="true">D</div>
+            <div>
+              <cite class="testimonial-card__name">Dewi Rahayu</cite>
+              <span class="testimonial-card__service">Foot Reflexology</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Testimonial 2 -->
+        <blockquote class="testimonial-card testimonial-card--featured" cite="#testimonials">
+          <div class="testimonial-card__stars" aria-label="Rating 5 bintang">★★★★★</div>
+          <p class="testimonial-card__quote">
+            "Hair coloring-nya hasilnya sesuai ekspektasi, bahkan melebihi! Stylist-nya mau
+            dengerin mau kita dulu, kasih saran yang tepat. Salon favorit saya di Jakarta!"
+          </p>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar" aria-hidden="true">S</div>
+            <div>
+              <cite class="testimonial-card__name">Sarah Kusuma</cite>
+              <span class="testimonial-card__service">Hair Coloring</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <!-- Testimonial 3 -->
+        <blockquote class="testimonial-card" cite="#testimonials">
+          <div class="testimonial-card__stars" aria-label="Rating 5 bintang">★★★★★</div>
+          <p class="testimonial-card__quote">
+            "Facial treatment-nya bagus banget, kulit saya jadi lebih cerah dan bersih. Tempatnya
+            bersih, nyaman, dan stafnya super ramah. Pasti balik lagi!"
+          </p>
+          <footer class="testimonial-card__footer">
+            <div class="testimonial-card__avatar" aria-hidden="true">A</div>
+            <div>
+              <cite class="testimonial-card__name">Anisa Putri</cite>
+              <span class="testimonial-card__service">Brightening Facial</span>
+            </div>
+          </footer>
+        </blockquote>
+
+      </div><!-- /.testimonials__grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       LOCATION SECTION (FR-05)
+       ============================================================ -->
+  <section class="section location" id="location" aria-labelledby="location-heading">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__label">Temukan Kami</span>
+        <h2 class="section__title" id="location-heading">Lokasi &amp; Jam Operasional</h2>
+      </div>
+
+      <div class="location__grid">
+
+        <!-- Map embed (FR-05) -->
+        <div class="location__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.1234567890!2d106.8271!3d-6.2246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3eef4e6d221%3A0x8abc6c4c2cfc8c25!2sMall%20Ambassador!5e0!3m2!1sen!2sid!4v1710000000000!5m2!1sen!2sid"
+            width="600"
+            height="400"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Peta lokasi BeGlamz Salon di Mall Ambassador, Jakarta Selatan"
+            aria-label="Google Maps — Mall Ambassador, Jakarta Selatan"
+          ></iframe>
+        </div>
+
+        <!-- Info panel -->
+        <div class="location__info">
+
+          <div class="info-block">
+            <div class="info-block__icon" aria-hidden="true">📍</div>
+            <div>
+              <h3 class="info-block__title">Alamat</h3>
+              <address class="info-block__text">
+                Mall Ambassador Lt. 2<br/>
+                Jl. Prof. Dr. Satrio Kav. 3-5<br/>
+                Kuningan, Jakarta Selatan<br/>
+                DKI Jakarta 12940
+              </address>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block__icon" aria-hidden="true">🕐</div>
+            <div>
+              <h3 class="info-block__title">Jam Operasional</h3>
+              <table class="hours-table" aria-label="Jam operasional BeGlamz">
+                <tbody>
+                  <tr>
+                    <td>Senin – Sabtu</td>
+                    <td>10:00 – 21:00</td>
+                  </tr>
+                  <tr>
+                    <td>Minggu</td>
+                    <td>11:00 – 20:00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="info-block">
+            <div class="info-block__icon" aria-hidden="true">📞</div>
+            <div>
+              <h3 class="info-block__title">Kontak</h3>
+              <p class="info-block__text">
+                <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+                  WhatsApp: +62 812-3456-7890
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <a
+            href="https://maps.google.com/?q=Mall+Ambassador+Jakarta"
+            class="btn btn--primary"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Buka di Google Maps"
+          >
+            Buka di Google Maps
+          </a>
+
+        </div><!-- /.location__info -->
+      </div><!-- /.location__grid -->
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       INSTAGRAM SECTION (FR-07 / FR-09)
+       ============================================================ -->
+  <section class="section instagram" id="contact" aria-labelledby="instagram-heading">
+    <div class="container">
+      <div class="section__header section__header--center">
+        <span class="section__label">Follow Kami</span>
+        <h2 class="section__title" id="instagram-heading">Ikuti Perjalanan Kecantikan Kami</h2>
+        <p class="section__desc">Dapatkan inspirasi gaya, promo terbaru, dan behind-the-scenes langsung di Instagram kami.</p>
+      </div>
+
+      <!-- Static Instagram fallback (FR-09) -->
+      <div class="instagram__cta">
+        <a
+          href="https://www.instagram.com/beglamzsalon"
+          class="instagram__link"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Ikuti @beglamzsalon di Instagram"
+        >
+          <svg class="instagram__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+          <span>@beglamzsalon</span>
+        </a>
+        <p class="instagram__note">Follow kami untuk inspirasi kecantikan &amp; promo eksklusif setiap minggu!</p>
+      </div>
+
+      <!-- Placeholder grid for future Instagram API integration -->
+      <div class="instagram__grid" aria-label="Preview feed Instagram" aria-hidden="true">
+        <div class="instagram__placeholder">📸</div>
+        <div class="instagram__placeholder">💅</div>
+        <div class="instagram__placeholder">💇‍♀️</div>
+        <div class="instagram__placeholder">✨</div>
+        <div class="instagram__placeholder">🦶</div>
+        <div class="instagram__placeholder">🌸</div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <div class="footer__brand">
+          <span class="footer__logo">✦ BeGlamz</span>
+          <p class="footer__tagline">Cantik &amp; Rileks di Jantung Jakarta</p>
+          <p class="footer__address">
+            Mall Ambassador Lt. 2<br/>
+            Jl. Prof. Dr. Satrio Kav. 3-5<br/>
+            Kuningan, Jakarta Selatan
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <h3 class="footer__nav-title">Navigasi</h3>
+          <ul role="list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#location">Location</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer__contact">
+          <h3 class="footer__nav-title">Hubungi Kami</h3>
+          <ul role="list">
+            <li>
+              <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer">
+                💬 WhatsApp
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/beglamzsalon" target="_blank" rel="noopener noreferrer">
+                📸 Instagram
+              </a>
+            </li>
+            <li>
+              <a href="https://maps.google.com/?q=Mall+Ambassador+Jakarta" target="_blank" rel="noopener noreferrer">
+                📍 Google Maps
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div><!-- /.footer__grid -->
+
+      <div class="footer__bottom">
+        <p>&copy; <span id="footer-year"></span> BeGlamz Salon &amp; Reflexology. All rights reserved.</p>
+        <p class="footer__credits">Made with ❤️ in Jakarta</p>
+      </div>
+
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       STICKY WHATSAPP FAB (NFR-04 / FR-06)
+       ============================================================ -->
+  <a
+    href="https://wa.me/6281234567890?text=Halo%20BeGlamz%21%20Saya%20ingin%20membuat%20janji%20untuk%20%5Blayanan%5D.%20Apakah%20ada%20slot%20yang%20tersedia%3F"
+    class="whatsapp-fab"
+    id="whatsapp-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat WhatsApp BeGlamz"
+    title="Chat via WhatsApp"
+  >
+    <svg class="whatsapp-fab__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+    <span class="whatsapp-fab__label">Chat WhatsApp</span>
+  </a>
+
+
+  <!-- ── JavaScript ── -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
